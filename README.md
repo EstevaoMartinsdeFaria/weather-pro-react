@@ -17,5 +17,4 @@ Para que o projeto funcione e faça as buscas corretamente, você precisará de 
 Por motivos de segurança, a chave da API nunca deve ficar exposta diretamente no código principal. Ela deve ser guardada em um arquivo de configuração local.
 
 1. Na raiz do projeto (fora da pasta `src`), crie um arquivo chamado `.env.local` (certifique-se de incluir o ponto no início do nome).
-2. Dentro do arquivo `.env.local`, adicione a seguinte linha de código, substituindo o texto após o sinal de igual pela chave que você copiou do site: VITE_WEATHER_API_KEY=sua_chave_da_api_aqui
-###Lembrese de colocar apenas esse texto, sem espaço, aspas, ponto e virgula.
+2. Dentro do arquivo `.env.local`, adicione a seguinte linha de código, substituindo o texto após o sinal de igual pela chave que você copiou do site: VITE_WEATHER_API_KEY=sua_chave_da_api_aqui **(Sem espaço, aspas, ponto e virgula.)**
